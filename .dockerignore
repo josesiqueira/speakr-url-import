@@ -61,3 +61,7 @@ tests/
 !requirements*.txt
 LICENSE
 CLAUDE.md
+
+# Secrets: docker-compose.yml passes these to the container through env_file
+.env
+.env.*
